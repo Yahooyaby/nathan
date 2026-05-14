@@ -1,0 +1,6 @@
+.idea/
+.n8n/
+.xlsx/
+*.json
+*.xlsx
+.htpasswd
